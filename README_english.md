@@ -1,6 +1,6 @@
 English | [中文](README.md)
 
-# Droidspaces RootFS Builder
+# Droidspaces RootFS Builder (Debian 13 CN-zh + KDE + Anland)
 
 Build ARM64 Linux RootFS images for Droidspaces on Android with GitHub Actions. Choose Debian, Ubuntu, Fedora, or Arch Linux, select KDE, KDE Mobile, GNOME, Anland Next, Niri, Hyprland, Mango, Denial, or command-line mode, then import the generated `.tar.xz` archive into Droidspaces.
 
