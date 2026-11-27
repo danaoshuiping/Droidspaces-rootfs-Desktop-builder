@@ -23,10 +23,10 @@ write_rootfs_config() {
         printf '%s\n' '# Droidspaces 推荐配置'
         printf 'enable_anland=%s\nenable_termux_x11=%s\nenable_pulseaudio=%s\n' "$anland" "$x11" "$pulse"
         printf 'allow_userns=%s\nenable_gpu_mode=%s\n' "$userns" "$gpu"
-        if [[ "$zh_tz_enabled" == true ]]; then
-            # DNS 交由 Droidspaces 管理，不在 RootFS 中固定指定
-            # printf '%s\n' 'dns_servers=114.114.114.114'
-        fi
+        # DNS 交由 Droidspaces 管理，不在 RootFS 中固定指定
+        # if [[ "$zh_tz_enabled" == true ]]; then
+        #   printf '%s\n' 'dns_servers=114.114.114.114'
+        # fi
         if [[ "$docker_enabled" == true ]]; then
             printf '%s\n' 'net_mode=nat'
         fi
